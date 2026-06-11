@@ -9,7 +9,7 @@
 | **Hackathon** | [Google Cloud Rapid Agent Hackathon](https://googlecloudplatform.devpost.com/) |
 | **Partner track** | **Fivetran** |
 | **Live demo** | https://aquaguard-2f6zkfuwfq-uc.a.run.app |
-| **Demo video** | _Add your ~3 minute video URL before Devpost submission_ |
+| **Demo video** | https://youtu.be/Pi5AIBO7w5A |
 
 ---
 
