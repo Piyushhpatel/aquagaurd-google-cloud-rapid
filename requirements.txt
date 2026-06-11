@@ -1,0 +1,8 @@
+google-adk>=1.18.0
+google-auth>=2.0.0
+python-dotenv>=1.0.0
+mcp>=1.0.0
+httpx>=0.28.0
+python-multipart>=0.0.9
+streamlit>=1.40.0
+fivetran-mcp @ git+https://github.com/fivetran/fivetran-mcp
